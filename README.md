@@ -57,3 +57,9 @@ MAKEFUN_INPUT_DIR=practice/input MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
 Node 22, no dependencies, no network, nothing installed.
+
+## Submission
+
+- **v1** — submission `01a236c2-3d55-7329-9c60-b6bacf6b01dd`, commit
+  `60ba9521ff99c28ed464ba723f9611dde12f8290`. Practice score 600,000
+  (6/10 solved). Results due 2026-12-25.
